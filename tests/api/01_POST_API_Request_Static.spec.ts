@@ -7,6 +7,8 @@ test.use({
     baseURL:process.env.BASE_API_URL,
 })
 
+/* test */
+
 test("Create POST API Request using static file in playwright",async({request})=>
 {
     //create POST API Request
